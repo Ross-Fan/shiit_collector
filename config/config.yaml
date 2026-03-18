@@ -1,0 +1,30 @@
+# 币安合约原始行情数据采集器配置
+
+# WebSocket 配置
+websocket:
+  # 币安合约 WebSocket 地址
+  base_url: "wss://fstream.binance.com"
+  # 重连间隔 (秒)
+  reconnect_interval: 5
+  # Ping 间隔 (秒)
+  ping_interval: 30
+
+# 需要订阅的交易对列表
+symbols:
+  - btcusdt
+  - ethusdt
+  - bnbusdt
+
+# 存储配置
+storage:
+  # 数据库文件存储目录
+  data_dir: "./data"
+  # 批量写入大小
+  batch_size: 1000
+  # 批量写入时间间隔 (秒)
+  flush_interval: 2
+
+# 日志配置
+logging:
+  # 日志级别: debug, info, warn, error
+  level: "info"
